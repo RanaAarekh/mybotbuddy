@@ -1,0 +1,6 @@
+﻿web/node_modules
+web/dist
+web/.angular
+backend/.venv
+backend/__pycache__
+web/.vite
